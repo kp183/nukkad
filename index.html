@@ -11,7 +11,7 @@
 <div style="font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;background:#F2B01E;color:#14231E;padding:4px 8px;border-radius:6px">Sample</div>
 </div>
 
-<div style="flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;padding:16px">
+<div id="chat-area" style="flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;padding:16px;overflow-y:auto">
 
 <div style="align-self:center;font-size:12px;color:#4F615A;background:#DCE5DF;padding:2px 10px;border-radius:10px">Today</div>
 
@@ -43,7 +43,7 @@
 </div>
 
 <div style="align-self:flex-end;width:250px;box-sizing:border-box;background:#D4EEE6;padding:10px 12px;border-radius:14px 14px 4px 14px;display:flex;align-items:center;gap:10px">
-<button type="button" aria-label="Play voice note" style="width:36px;height:36px;border-radius:18px;border:0;background:#0F6B5C;display:flex;align-items:center;justify-content:center;padding:0;flex:none">
+<button type="button" id="play-note" aria-label="Play sample Hindi voice note" style="width:36px;height:36px;border-radius:18px;border:0;background:#0F6B5C;display:flex;align-items:center;justify-content:center;padding:0;flex:none">
 <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><polygon points="7,4 19,12 7,20" fill="#FFFFFF"/></svg>
 </button>
 <svg viewBox="0 0 117 28" width="117" height="28" role="img" aria-label="Voice note waveform" style="flex:1;min-width:0">
@@ -75,7 +75,7 @@
 <div style="font-weight:600">सुन लिया भैया। ये सामान मिला:</div>
 <div style="font-size:13px;color:#4F615A;margin-bottom:6px">Got it. I found these items:</div>
 
-<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid #E3EAE5">
+<div style="class="item-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid #E3EAE5"">
 <div style="min-width:0">
 <div style="font-weight:600">सूती कुर्ता</div>
 <div style="font-size:13px;color:#4F615A">Cotton kurta · 12 pcs</div>
@@ -83,7 +83,7 @@
 <div style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:18px">₹450</div>
 </div>
 
-<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid #E3EAE5">
+<div style="class="item-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid #E3EAE5"">
 <div style="min-width:0">
 <div style="font-weight:600">फॉर्मल शर्ट</div>
 <div style="font-size:13px;color:#4F615A">Formal shirt · 8 pcs</div>
@@ -91,7 +91,7 @@
 <div style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:18px">₹600</div>
 </div>
 
-<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid #E3EAE5">
+<div style="class="item-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid #E3EAE5"">
 <div style="min-width:0">
 <div style="font-weight:600">चादर (डबल)</div>
 <div style="font-size:13px;color:#4F615A">Double bedsheet · 15 pcs</div>
@@ -99,7 +99,7 @@
 <div style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:18px">₹350</div>
 </div>
 
-<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid #E3EAE5">
+<div style="class="item-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid #E3EAE5"">
 <div style="min-width:0">
 <div style="font-weight:600">दुपट्टा</div>
 <div style="font-size:13px;color:#4F615A">Dupatta · 20 pcs</div>
@@ -108,11 +108,11 @@
 </div>
 
 <div style="display:flex;gap:8px;margin-top:10px">
-<a href="shop.html" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:6px 10px;border-radius:12px;background:#0F6B5C;color:#FFFFFF;text-decoration:none;font-weight:600;line-height:1.2;text-align:center">
+<a href="shop.html" id="confirm-listing" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:6px 10px;border-radius:12px;background:#0F6B5C;color:#FFFFFF;text-decoration:none;font-weight:600;line-height:1.2;text-align:center">
 <span>हाँ, सही है</span>
 <span style="font-size:12px;font-weight:400;color:#CFE8E1">Yes, correct</span>
 </a>
-<button type="button" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:6px 10px;border-radius:12px;border:1.5px solid #0F6B5C;background:#FFFFFF;color:#0F6B5C;font-family:inherit;font-size:15px;font-weight:600;line-height:1.2">
+<button type="button" id="edit-items" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:6px 10px;border-radius:12px;border:1.5px solid #0F6B5C;background:#FFFFFF;color:#0F6B5C;font-family:inherit;font-size:15px;font-weight:600;line-height:1.2">
 <span>बदलें</span>
 <span style="font-size:12px;font-weight:400;color:#4F615A">Edit</span>
 </button>
@@ -122,11 +122,12 @@
 </div>
 
 <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;background:#F7FAF8;border-top:1px solid #D5DED8">
-<input id="msg" type="text" placeholder="Message" aria-label="Message" style="flex:1;min-width:0;height:44px;box-sizing:border-box;border-radius:22px;border:1px solid #D5DED8;background:#FFFFFF;padding:0 16px;font-family:inherit;font-size:15px;color:#14231E">
-<button type="button" aria-label="Record voice note" style="width:44px;height:44px;border-radius:22px;border:0;background:#0F6B5C;display:flex;align-items:center;justify-content:center;padding:0;flex:none">
+<input id="msg" type="text" placeholder="Message · press Enter to send" aria-label="Message · press Enter to send" style="flex:1;min-width:0;height:44px;box-sizing:border-box;border-radius:22px;border:1px solid #D5DED8;background:#FFFFFF;padding:0 16px;font-family:inherit;font-size:15px;color:#14231E">
+<button type="button" id="voice-input" aria-label="Use sample voice note" style="width:44px;height:44px;border-radius:22px;border:0;background:#0F6B5C;display:flex;align-items:center;justify-content:center;padding:0;flex:none">
 <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M6 11v1a6 6 0 0 0 12 0v-1"/><path d="M12 18v3"/></svg>
 </button>
 </div>
 
 </div>
+<script src="app.js"></script>
 </body></html>

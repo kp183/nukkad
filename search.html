@@ -9,7 +9,7 @@
 </div>
 <div style="display:flex;align-items:center;gap:8px;background:#FFFFFF;border-radius:24px;padding:4px 4px 4px 16px;color:#14231E">
 <input id="q" type="text" value="सूती कुर्ता" aria-label="Search for an item" style="flex:1;min-width:0;height:40px;box-sizing:border-box;border:0;background:transparent;font-family:inherit;font-size:16px;color:#14231E">
-<button type="button" aria-label="Search by voice" style="width:44px;height:44px;border-radius:22px;border:0;background:#0F6B5C;display:flex;align-items:center;justify-content:center;padding:0;flex:none">
+<button type="button" id="voice-search" aria-label="Search with a sample voice query" style="width:44px;height:44px;border-radius:22px;border:0;background:#0F6B5C;display:flex;align-items:center;justify-content:center;padding:0;flex:none">
 <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M6 11v1a6 6 0 0 0 12 0v-1"/><path d="M12 18v3"/></svg>
 </button>
 </div>
@@ -18,9 +18,9 @@
 
 <div style="flex:1;min-height:0;display:flex;flex-direction:column;gap:10px;padding:16px;overflow:hidden">
 
-<div style="font-size:13px;color:#4F615A">3 shops have this in stock, cheapest first</div>
+<div id="search-summary" aria-live="polite" style="font-size:13px;color:#4F615A">3 shops have this in stock, cheapest first</div>
 
-<a href="shop.html" style="display:flex;flex-direction:column;gap:6px;background:#FFFFFF;padding:14px;border-radius:12px;text-decoration:none;color:#14231E;border:1.5px solid #0F6B5C">
+<a href="shop.html" data-search-card data-search-terms="cotton kurta सूती कुर्ता kurta सूती श्री ganesh गणेश cloth centre kondhwa" style="display:flex;flex-direction:column;gap:6px;background:#FFFFFF;padding:14px;border-radius:12px;text-decoration:none;color:#14231E;border:1.5px solid #0F6B5C">
 <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px">
 <div style="min-width:0">
 <div style="font-weight:600;font-size:16px">श्री गणेश कपड़ा केंद्र</div>
@@ -34,7 +34,7 @@
 </div>
 </a>
 
-<div style="display:flex;flex-direction:column;gap:6px;background:#FFFFFF;padding:14px;border-radius:12px">
+<div data-search-card data-search-terms="cotton kurta सूती कुर्ता kurta सूती meera मीरा vastralaya वस्त्रालय" style="display:flex;flex-direction:column;gap:6px;background:#FFFFFF;padding:14px;border-radius:12px">
 <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px">
 <div style="min-width:0">
 <div style="font-weight:600;font-size:16px">मीरा वस्त्रालय</div>
@@ -48,7 +48,7 @@
 </div>
 </div>
 
-<div style="display:flex;flex-direction:column;gap:6px;background:#FFFFFF;padding:14px;border-radius:12px">
+<div data-search-card data-search-terms="cotton kurta सूती कुर्ता kurta सूती patel पटेल garments गारमेंट्स" style="display:flex;flex-direction:column;gap:6px;background:#FFFFFF;padding:14px;border-radius:12px">
 <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px">
 <div style="min-width:0">
 <div style="font-weight:600;font-size:16px">पटेल गारमेंट्स</div>
@@ -74,4 +74,5 @@ Prices and stock come from each shopkeeper&rsquo;s own photo and voice updates. 
 </div>
 
 </div>
+<script src="app.js"></script>
 </body></html>

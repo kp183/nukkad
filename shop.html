@@ -4,7 +4,7 @@
 
 <div style="padding:20px 16px 16px;background:#0F6B5C;color:#FFFFFF;display:flex;flex-direction:column;gap:6px">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
-<div style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#CFE8E1">Listed 1 minute ago</div>
+<div id="listing-status" style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#CFE8E1">Listed 1 minute ago</div>
 <div style="font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;background:#F2B01E;color:#14231E;padding:4px 8px;border-radius:6px">Sample</div>
 </div>
 <div style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:26px;line-height:1.15">श्री गणेश कपड़ा केंद्र</div>
@@ -26,7 +26,7 @@
 <div style="width:44px;height:44px;border-radius:8px;background:#2F5D8A;flex:none"></div>
 <div style="flex:1;min-width:0">
 <div style="font-weight:600">सूती कुर्ता · Cotton kurta</div>
-<div style="font-size:13px;color:#4F615A">12 in stock</div>
+<div style="font-size:13px;color:#4F615A"><span class="stock-count">12</span> in stock</div>
 </div>
 <div style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:18px">₹450</div>
 </div>
@@ -35,7 +35,7 @@
 <div style="width:44px;height:44px;border-radius:8px;background:#E9E4D8;border:1px solid #D5CFC0;box-sizing:border-box;flex:none"></div>
 <div style="flex:1;min-width:0">
 <div style="font-weight:600">फॉर्मल शर्ट · Formal shirt</div>
-<div style="font-size:13px;color:#4F615A">8 in stock</div>
+<div style="font-size:13px;color:#4F615A"><span class="stock-count">8</span> in stock</div>
 </div>
 <div style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:18px">₹600</div>
 </div>
@@ -44,7 +44,7 @@
 <div style="width:44px;height:44px;border-radius:8px;background:#8E2F3E;flex:none"></div>
 <div style="flex:1;min-width:0">
 <div style="font-weight:600">चादर (डबल) · Double bedsheet</div>
-<div style="font-size:13px;color:#4F615A">15 in stock</div>
+<div style="font-size:13px;color:#4F615A"><span class="stock-count">15</span> in stock</div>
 </div>
 <div style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:18px">₹350</div>
 </div>
@@ -53,13 +53,13 @@
 <div style="width:44px;height:44px;border-radius:8px;background:#D9A528;flex:none"></div>
 <div style="flex:1;min-width:0">
 <div style="font-weight:600">दुपट्टा · Dupatta</div>
-<div style="font-size:13px;color:#4F615A">20 in stock</div>
+<div style="font-size:13px;color:#4F615A"><span class="stock-count">20</span> in stock</div>
 </div>
 <div style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:18px">₹180</div>
 </div>
 
 <div style="margin-top:auto;font-size:13px;color:#4F615A;background:#DCE5DF;padding:10px 12px;border-radius:10px">
-Update stock any time by sending a new photo or a voice note, for example &ldquo;दुपट्टा खत्म&rdquo;.
+<span>Try a sample stock update (12 → 11):</span> <button id="stock-update" type="button" style="margin-left:6px;border:0;border-radius:8px;padding:6px 10px;background:#0F6B5C;color:white;font:inherit;font-weight:600">Update stock</button>
 </div>
 
 </div>
@@ -70,4 +70,5 @@ Update stock any time by sending a new photo or a voice note, for example &ldquo
 </div>
 
 </div>
+<script src="app.js"></script>
 </body></html>

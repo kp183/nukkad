@@ -8,3 +8,7 @@ All four screens are static HTML with sample data. There is no backend, AI model
 - `shop.html` shop page
 - `search.html` shopper search
 - `passport.html` shop passport (sample readiness card, not a loan or an offer)
+
+## Try the interactive demo
+
+Open `index.html` and follow the flow. You can edit and confirm the sample item list, send a sample Hindi voice update, search shops by typing, update sample stock, and toggle the sample sharing consent. The voice search and voice note are simulated; the play button uses your browser's speech synthesis. All data is sample data stored only in this browser. There is no server, AI extraction, real microphone recording, or lender connection.
